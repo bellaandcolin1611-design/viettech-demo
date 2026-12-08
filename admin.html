@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Thông tin thời hạn hoạt động và tình trạng công bố của website VIETTECH.">
+  <title>Thông tin thời hạn website | VIETTECH</title>
+  <style>
+
+    :root{--bg:#f5f6f7;--surface:#fff;--surface2:#f1f3f5;--line:#e1e5e9;--text:#26323d;--muted:#687582;--accent:#245b83;--green:#4d806b;--amber:#a87824;--red:#b34b4b}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;padding:34px 18px;background:var(--bg);color:var(--text);font-family:Arial,'Be Vietnam Pro',sans-serif;line-height:1.6}
+    .container{width:min(900px,100%);margin:0 auto}
+    .header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:4px 2px 22px;border-bottom:1px solid var(--line);margin-bottom:32px}
+    .brand{font-size:20px;font-weight:700;letter-spacing:.7px}.brand span{color:var(--accent)}
+    .brand small{display:block;margin-top:4px;color:var(--muted);font-size:9px;font-weight:600;letter-spacing:1.2px}
+    .back{color:#53616d;text-decoration:none;font-size:13px}.back:hover{color:var(--accent)}
+    .eyebrow{color:#54718a;font-size:10px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;margin-bottom:10px}
+    h1{font-size:clamp(26px,5vw,36px);line-height:1.25;letter-spacing:-.5px;margin:0 0 12px;font-weight:700}
+    .lead{max-width:690px;color:var(--muted);font-size:14px;line-height:1.8;margin:0}
+    .status-card{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:25px 0 16px;padding:16px 18px;background:#fff;border:1px solid var(--line);border-radius:4px}
+    .status-label{font-size:12px;color:var(--muted);margin-bottom:5px}.status-value{font-size:14px;font-weight:700}
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:7px 11px;border-radius:3px;background:#edf4ef;color:var(--green);font-size:11px;font-weight:700;white-space:nowrap}
+    .pill:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+    .panel{background:#fff;border:1px solid var(--line);border-radius:4px;padding:25px;box-shadow:0 3px 12px rgba(24,39,54,.035)}
+    .panel-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:20px}
+    h2{font-size:16px;margin:0 0 5px}.sub{font-size:12px;color:var(--muted);line-height:1.6;margin:0}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .field{padding:17px 18px;background:#f7f8f9;border:1px solid #e7eaed;border-radius:3px;min-height:105px}
+    .field-label{display:block;color:#697681;font-size:10px;font-weight:700;letter-spacing:.6px;margin-bottom:11px}
+    .field-value{font-size:clamp(19px,3vw,24px);font-weight:700;letter-spacing:0;font-variant-numeric:tabular-nums}
+    .field-hint{font-size:11px;color:#7c8791;margin-top:6px}
+    .progress-wrap{margin-top:18px;padding:16px 18px;background:#f7f8f9;border:1px solid #e7eaed;border-radius:3px}
+    .progress-top{display:flex;justify-content:space-between;gap:12px;font-size:12px;color:var(--muted);margin-bottom:11px}.progress-top strong{color:var(--text)}
+    .track{height:6px;background:#e2e7eb;border-radius:2px;overflow:hidden}.bar{height:100%;width:0;background:var(--accent);border-radius:2px;transition:width .3s}
+    .notice{display:flex;gap:11px;margin-top:17px;padding:14px 15px;border:1px solid #e2e7eb;border-radius:3px;background:#f8f9fa;color:#65727d;font-size:12px;line-height:1.75}
+    .notice-mark{flex:0 0 21px;width:21px;height:21px;border:1px solid #cbd5dd;border-radius:50%;display:grid;place-items:center;color:var(--accent);font-weight:700;font-size:11px}
+    .footer{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:20px;color:#77838d;font-size:11px;line-height:1.7}
+    @media(max-width:600px){body{padding:22px 14px}.header{margin-bottom:25px}.status-card{align-items:flex-start;flex-direction:column}.panel{padding:19px 15px}.grid{grid-template-columns:1fr}.field{min-height:auto}.panel-head{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="brand">VIET<span>TECH</span><small>WEBSITE INFORMATION</small></div>
+      <a class="back" href="index.html">← Quay lại trang chủ</a>
+    </header>
+
+    <section aria-labelledby="page-title">
+      <div class="eyebrow">Thông tin công bố</div>
+      <h1 id="page-title">Thời hạn hoạt động của website</h1>
+      <p class="lead">Trang này cung cấp thông tin về thời gian hoạt động dự kiến của website VIETTECH, giúp khách truy cập và đơn vị thẩm định thuận tiện tra cứu, đối chiếu.</p>
+
+      <div class="status-card">
+        <div>
+          <div class="status-label">Tình trạng thời hạn</div>
+          <div class="status-value" id="status-description">Đang cập nhật trạng thái…</div>
+        </div>
+        <span class="pill" id="status-pill">Đang xác định</span>
+      </div>
+
+      <section class="panel" aria-labelledby="period-title">
+        <div class="panel-head">
+          <div>
+            <h2 id="period-title">Thông tin thời gian</h2>
+            <p class="sub">Thời hạn được công bố cho website VIETTECH</p>
+          </div>
+        </div>
+        <div class="grid">
+          <div class="field">
+            <span class="field-label">NGÀY BẮT ĐẦU</span>
+            <div class="field-value">27/11/2026</div>
+            <div class="field-hint">Ngày bắt đầu thời hạn công bố</div>
+          </div>
+          <div class="field">
+            <span class="field-label">NGÀY KẾT THÚC</span>
+            <div class="field-value">27/11/2027</div>
+            <div class="field-hint">Ngày kết thúc thời hạn công bố</div>
+          </div>
+          <div class="field">
+            <span class="field-label">TỔNG THỜI HẠN</span>
+            <div class="field-value">01 năm</div>
+            <div class="field-hint">Từ ngày bắt đầu đến ngày kết thúc</div>
+          </div>
+          <div class="field">
+            <span class="field-label">THỜI GIAN CÒN LẠI</span>
+            <div class="field-value" id="remaining">—</div>
+            <div class="field-hint">Tự động cập nhật theo ngày truy cập</div>
+          </div>
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-top"><span>Tiến độ thời hạn</span><strong id="progress-label">—</strong></div>
+          <div class="track" role="progressbar" aria-label="Tiến độ thời hạn website" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-track"><div class="bar" id="progress-bar"></div></div>
+        </div>
+        <div class="notice">
+          <span class="notice-mark">i</span>
+          <div>Thông tin trên là thông tin thời hạn được công bố của website. Khi có thay đổi, nội dung sẽ được cập nhật và đăng tải lại cùng phiên bản website mới.</div>
+        </div>
+      </section>
+    </section>
+
+    <footer class="footer">
+      <span>VIETTECH · Thông tin thời hạn website</span>
+      <span>Ngày truy cập: <time id="today">—</time></span>
+    </footer>
+  </main>
+  <script>
+    (function(){
+      const start = new Date(2026, 10, 27, 0, 0, 0);
+      const end = new Date(2027, 10, 27, 23, 59, 59);
+      const now = new Date();
+      const day = 86400000;
+      const remaining = document.getElementById('remaining');
+      const statusDescription = document.getElementById('status-description');
+      const statusPill = document.getElementById('status-pill');
+      const progressBar = document.getElementById('progress-bar');
+      const progressLabel = document.getElementById('progress-label');
+      const progressTrack = document.getElementById('progress-track');
+      document.getElementById('today').textContent = new Intl.DateTimeFormat('vi-VN',{day:'2-digit',month:'2-digit',year:'numeric'}).format(now);
+      const total = end - start;
+      const elapsed = now - start;
+      const percent = Math.max(0, Math.min(100, Math.round((elapsed / total) * 100)));
+      if(now < start){
+        const days = Math.ceil((start-now)/day);
+        statusDescription.textContent = 'Chưa đến ngày bắt đầu thời hạn';
+        statusPill.textContent = 'Chưa bắt đầu'; statusPill.style.background='#3b301b'; statusPill.style.color='var(--amber)';
+        remaining.textContent = days + ' ngày';
+        progressLabel.textContent = 'Chưa bắt đầu';
+      }else if(now <= end){
+        const days = Math.max(0,Math.ceil((end-now)/day));
+        statusDescription.textContent = 'Website đang trong thời hạn công bố';
+        statusPill.textContent = 'Còn hiệu lực';
+        remaining.textContent = days + ' ngày';
+        progressLabel.textContent = percent + '%';
+        progressBar.style.width = percent + '%';
+        progressTrack.setAttribute('aria-valuenow',String(percent));
+      }else{
+        statusDescription.textContent = 'Đã vượt quá ngày kết thúc thời hạn công bố';
+        statusPill.textContent = 'Đã hết hạn'; statusPill.style.background='#3b2028'; statusPill.style.color='var(--red)';
+        remaining.textContent = '0 ngày';
+        progressLabel.textContent = '100%'; progressBar.style.width='100%'; progressTrack.setAttribute('aria-valuenow','100');
+        progressBar.style.background='var(--red)';
+      }
+    })();
+  </script>
+</body>
+</html>
